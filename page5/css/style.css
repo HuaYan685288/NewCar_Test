@@ -1,0 +1,1011 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    width: 100%;
+    overflow-x: hidden;
+    background-color: #f6f6f6;
+}
+a{
+    text-decoration: none;
+    color: #000;
+}
+li{
+    list-style: none;
+}
+.nav-sele div span{
+    font-size: 20px;
+}
+.nav-top{
+    width: 100%;
+    max-width: 1980px;
+    margin: auto;
+    height: 70px;
+    display: flex;
+}
+.top-left {
+    width: 20%;
+    height: 70px;
+    display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.top-left img{
+    width: 150px;
+    height: 55px;
+    float: left;
+    margin-left: 25px;
+}
+.top-left div{
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+}
+.top-left div p{
+    font-size: 10px;
+}
+.top-left span{
+    display: block;
+    width: 80px;
+    height: 20px;
+    float: left;
+    font-size: 10px;
+}
+.top-center{
+    width: 120%;
+    margin-left: -80px;
+    margin-top: -110px;
+    background-size: 100% 100%;
+    height:125px;
+    display: flex;
+}
+.top-center img{
+    width: 91%;
+    height: 217px;
+    float: left;
+}
+.top-right {
+    width: 35%;
+    height: 125px;
+    line-height: 80px;
+    display: flex;
+    justify-content: center;
+}
+.top-right input{
+    margin-left: -160px;
+    border: 1px solid #399860;
+    border-radius: 10px;
+    height: 30px;
+    margin-top: 30px;
+    width: 65%;
+    color:#BBB6B7;
+    padding-left: 10px;
+}
+.right—box{
+    left: 215px;
+    width:20%;
+    height: 32px;
+    line-height: 32px;
+    margin-top: 30px;
+    margin-left: -50px;
+   background-color: #399860;
+   color: #fff;
+    border-radius: 25px;
+    text-align: center;
+}
+.vle p{
+    text-align: center;
+    width: 70px;
+}
+.top-right span{
+width: 20%;
+height: 120px;
+line-height: 130px;
+text-align: center;
+}
+.top-left .pq{
+    font-size: 12px;
+    margin-top: 30px;
+    width: 100px;
+    display: flex;
+    
+}
+.top-left .pq i{
+    width: 10px;
+    height: 10px;
+    position: relative;
+    top: -12px;
+    left: 30px;
+    background: url(../img/已定位_local.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    display: inline-block;
+}
+#dq{
+    font-size: 12px;
+    border: none;
+    cursor:pointer;
+}
+.top-right span{
+    width: 160px;
+    height: 32px;
+    margin-top: 50px;
+background-image: url(../img/用户.png);
+background-size: 20px 20px;
+background-position:40px 6px ;
+background-repeat: no-repeat;
+cursor:pointer;
+}
+.top-right .load{
+    width: 50px;
+    height: 32px;
+    line-height: 32px;
+    background-color: #48A06C;
+    text-align: center;
+    position: relative;
+    left: 50px;
+    margin-top: 30px;
+    border-radius: 10px;
+    color: #fff;
+    cursor:pointer;
+}
+.nav-sele{
+    background-color: #55A776; 
+    margin: auto;
+    width: 100%;
+    max-width: 1980px;
+    height: 50px;
+    text-align: left;
+}
+.nav-sele div{
+    width:7.69%;
+    height: 100%;
+    font-size: 18px;
+    background-color: #55A776;
+    float: left;
+    text-align: center;
+    line-height: 50px;
+    color: #fff;
+}
+.nav-sele div select{
+    border: none;
+    background-color: #55A776;
+    width: 100%;
+    height: 30px;
+    text-align: center;
+    color: #fff;
+}
+.nav-sele .atv select{
+    background-color: #1B8947;
+    
+}
+.atv span{
+    display: inline-block;
+}
+
+.atv article{
+    position: relative;
+    z-index: 1;
+    display: none;
+}
+.atv article span:hover{
+    background-color: #1B8947;
+}
+.atv article span{
+    width: 146.33px;
+    height: 51px;
+    line-height: 50px;
+    background-color: #fff;
+}
+.atv i{
+    width: 20px;
+    height: 20px;
+    position: relative;
+    top: 5px;
+    left: 10px;
+    background: url(../img/单箭头.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    display: inline-block;
+    transform: rotateZ(90deg);
+}
+.move {
+    position: fixed;
+    top: -5px;
+}
+.move1 {
+    display: block !important;
+    opacity: 0;
+}
+.nav-sele .atv select option,.nav-sele .atv1 select option{
+    width: 140px;
+    height: 40px;
+    color: orange;
+    background-color: #fff;
+}
+.nav-sele div,.nav-sele div select{
+    cursor:pointer;
+}
+.nav-sele div:hover,.nav-sele div select:hover{
+    color: orange;
+}
+.nav-sele div select option:hover{
+    color: green;
+}
+.nav-center{
+    display: flex;
+    margin-top: 60px;
+    width: 100%;
+    max-width: 1980px;
+    margin: auto;
+}
+.center-left {
+    width: 180px;
+    background-color: #fff;
+}
+.nav-center .center-left div,
+.nav-center .center-left article{
+    font-size: 16px;
+    width: 65%;
+    height: 40px;
+    padding-left: 10px;
+    margin-left: 15px;
+    color: #000;
+    cursor: pointer;
+}
+.nav-center .c-l-center2 {
+    height: 40px !important;
+}
+.nav-center .center-left div{
+    line-height: 40px;
+}
+.nav-center .center-left div i{
+    margin-left: 32px;
+    content:url(../img/左箭头.png);
+    width:15px;
+    height: 15px;
+    background-size: 10px 10px;
+}
+#xc{
+    margin-top: 20px;
+    top: 120px;
+    left: 10px;
+    height: 40px;
+    width: 180px;
+    position: absolute;
+}
+.xc:hover a{
+    color:#fff;
+}
+.xc:hover{
+   
+    background-color: #6DB289;
+}
+.nav-center .center-left div:nth-child(1) i{
+    margin-left: 50px;
+    margin-top: 5px;
+    content:url(../img/左箭头.png);
+    width:15px;
+    height: 15px;
+    background-size: 10px 10px;
+}
+.nav-center .center-left div:nth-child(10) i{
+    margin-left: 15px;
+    content:url(../img/左箭头.png);
+    width:15px;
+    height: 15px;
+    background-size: 10px 10px;
+}
+.nav-center .center-left div:nth-child(4) i{
+    margin-left: 32px;
+    position: relative;
+    top: 15px;
+    content:url(../img/左箭头.png);
+    width:15px;
+    height: 15px;
+    background-size: 10px 10px;
+}
+.nav-center .center-left div:nth-child(9) i,
+.nav-center .center-left div:nth-child(8) i,
+.nav-center .center-left div:nth-child(7) i{
+    margin-left: 48px;
+    margin-top: 5px;
+    content:url(../img/左箭头.png);
+    width:15px;
+    height: 15px;
+    background-size: 10px 10px;
+}
+.nav-center .center-left .c-l-center1{
+    width: 81%;
+    height: 70px;
+}
+.nav-center .center-left .c-l-center5{
+    width: 180px;
+    height: 130px;
+}
+.c-l-center5 span{  
+    font-size: 12px;
+}
+.c-l-center1 span{
+    font-size: 12px;
+    display: inline-block;
+}
+.nav-center .center-left  .c-l-center3{
+ width: 150px;
+ height: 120px;
+}
+.c-l-center3 span{
+    font-size: 12px;
+    display: inline-block;
+    width: 60px;
+    height: 20px;
+    line-height: 20px;
+}
+.nav-center .center-left .c-l-center4{
+    width: 150px;
+    height: 90px;
+}
+.nav-center .center-left .c-l-center4 span{
+    display:inline-block;
+    font-size: 12px;
+    width:70px;
+    height: 20px;
+    line-height: 20px;
+}
+
+.c-c-tb div button:hover,
+.nav-center .center-left div a:hover{
+    color: orange !important;
+    cursor: pointer;
+}
+.center-right div p:hover,
+.center-right div div span:hover, 
+.center-right div div p:hover,
+.c-c-bbottom p:hover,
+.lost div:hover,
+.c-c-bbottom span:hover,
+.center-left article span:hover,
+.center-left span:hover,.center-left div:hover,
+.center-right .qr span:hover{
+    color: green !important;
+    cursor: pointer;
+}
+.center-left3{
+    display: none;
+}
+.center-center{
+    width:1380px;
+}
+.c-c-bottom{
+    width: 93%;
+    margin-left: 70px;
+}
+.c-c-top{
+    width: 90%;
+    margin: auto;
+}
+.c-c-tb{
+    margin-top: 20px;
+    display: flex   ;
+}
+.c-c-tb div{
+    z-index: 0;
+    width: 225px;
+    height: 200px;
+    margin-right: 40px;
+    background-color: #fff;
+}
+.c-c-tb div img{
+    z-index: -1;
+}
+.c-c-tb div p
+,.c-c-tb div span{
+    width: 225px;
+    z-index: 2;
+    display: inline-block;
+    text-align: center;
+    font-size: 14px;
+    color: #9EA09E;
+    height: 30px;
+}
+.c-c-tb div p{
+    font-size: 16px;
+    color: #000;
+}
+.c-c-tb div button{
+    margin-left: 85px;
+    width: 50px;
+    height: 25px;
+    background-color: #55A776;
+    color: #fff;
+    border: none;
+}
+.c-c-top .c-c-tt p{
+    font-size: 20px;
+    display: inline-block;
+    height: 50px;
+    line-height: 80px;
+    margin-right: 80px;
+}
+.c-c-tb div p:hover,
+.c-c-tb div span:hover,
+.c-c-top .c-c-tt p:hover{
+    color: green;
+    cursor: pointer;
+}
+.c-c-tbc{
+    height: 60px;
+    font-size: 12px;
+    text-align: right;
+}
+.c-c-tbc span{
+    width: 25px;
+    text-align: center;
+    height: 20px;
+    margin-top: 20px;
+    line-height: 20px;
+    display: inline-block;
+    margin-left: 20px;
+    background-color: #E9E9E9;
+}
+.c-c-btop{
+    width: 100px;
+    height: 45px;
+    position: relative;
+    right: -1181px;
+    margin-right: 20px;
+    background-color: #61AD80;
+}
+.c-c-btop img{
+    width: 20px;
+    height: 20px;
+    margin-top: 12.5px;
+    margin-left: 20px;
+}
+.c-c-btop span{
+    height: 30px;
+    position: relative;
+    top: -5px;
+    margin-left: 5px;
+    display: inline-block;
+    color: #fff;
+}
+.c-c-bbtop{
+    display: flex;
+    padding-left: 15px;
+    padding-top: 15px;
+    line-height: 42px;
+}
+.c-c-bbottom{
+    background-color: #fff; 
+}
+.c-c-bbb{
+    width: 87%;
+    margin-left:60px ;
+    font-size: 14px;
+}
+.c-c-bbb p span{
+ 
+    color: #FF8013;
+}
+.c-c-bbb img{
+    margin-right: 40px;
+}
+.c-c-bbt {
+
+    display: inline-flex;
+    width: 400px;
+    margin-bottom: 10px;
+}
+.c-c-bbt p{
+    width: 140px;
+    height: 40px;
+    background-color: #E9E9E9;
+}
+.c-c-bbt1{
+    float: right;
+}
+.c-c-bbt span{
+    font-size: 12px;
+    line-height: 40px;
+}
+.c-c-bbt1 p span,
+.c-c-bbt p span{
+    font-size: 12px;
+    position: relative;
+    color: #000;
+top: -8px;
+}
+.c-c-bbt p i{
+    content: url(../img/添加.png);
+    width: 25px;
+    height: 25px;
+    margin-left: 10px;
+    margin-top: 7.5px;
+    margin-right: 10px;
+}
+.c-c-bbt1 P{
+    display: inline-block;
+}
+.c-c-bbt1 .c-c-f i{
+    content: url(../img/更多.png);
+    width: 25px;
+    height: 25px;
+    margin-left: 10px;
+    margin-top: 7.5px;
+    margin-right: 10px;
+}
+.c-c-bbt1 .c-c-s i{
+    content: url(../img/赞_thumbs-up.png);
+    width: 25px;
+    height: 25px;
+    margin-left: 10px;
+    margin-top: 7.5px;
+    margin-right: 10px;
+}
+.c-c-bbt1 .c-c-t i{
+    content: url(../img/喜欢_like.png);
+    width: 25px;
+    height: 25px;
+    margin-left: 10px;
+    margin-top: 7.5px;
+    margin-right: 10px;
+}
+.center-right{
+    width: 300px;
+    margin-top: 40px;   
+}
+.center-right p,
+.center-right span{
+    font-size: 18px;
+    height: 40px;
+    line-height: 40px;
+}
+.center-right p{
+    float: right;
+}
+.center-right p i{
+    width: 10px;
+    height: 10px;
+    margin-left: 10px;
+    content: url(../img/刷新图标.png);
+}
+.center-right div{
+    margin-top: 10px;
+    width: 310px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+}
+.center-right div p{
+    position: relative;
+    left: 15px;
+    font-size: 12px;    
+}
+.center-right div div{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+}
+.center-right div span i{
+    width: 18px;
+    height: 18px;
+    margin-right:5px;
+    position: relative;
+    top: 5px;
+    content: url(../img/添加.png);
+}
+.center-right div div span,
+.center-right div div p{
+    width: 150px;
+    font-size: 10px;
+}
+.sec p{
+    height: 30px;
+    line-height: 30px;
+}
+.center-right .sec div{
+    margin-top: 0;
+}
+.lost{
+    width: 100%;
+
+}
+.lost{
+    margin: auto;
+    margin-top: 30px;
+    width: 210px;
+    height: 100px;
+}
+.lost div{
+    width: 210px;
+    height: 70px;
+    color: #9EA09E;
+    font-size: 18px;
+    text-align: center;
+    line-height: 70px;  
+}
+.lost i{
+ content:url(../img/三角形.png);
+ width: 35px;
+ height: 20px;
+ transform: rotateZ(180deg);
+}
+.center-right .qr {
+    background-color: #fff;
+    margin: auto;
+    margin-top: 20px;
+    height: 280px;
+}   
+.center-right .qrbox{
+    margin-top: 0px;
+    flex-direction: column;
+    height: 170px;
+}
+.center-right .qrbox p{
+    display: block;
+    position: static;
+    width: 300px;
+    height: 50px;
+    line-height: 50px;
+    font-size: 14px;
+    text-align: center;
+}
+.center-right .qrbox img{
+    width: 120px;
+    height: 120px;
+    margin-left: 91px;
+}
+.center-right .qr span{
+    font-size: 12px;
+    line-height: 30px;
+    width: 66%;
+    margin-left: 55px;
+    margin-bottom: 30px;
+    display: inline-block;
+}
+.xc{
+    
+    background-color: #55A776;
+}
+.xc a{
+    color: #fff !important  ;
+}
+/* 底部 */
+.nav-bottom{
+    width: 100%;
+    background-color: #4F9B5F;
+    height: 200px;
+    margin: 0 auto;
+    z-index: -1;
+    position: absolute;
+    top: 1850px;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-top: 1px solid gray;
+}
+.center-left1 span:hover{
+    color: #fff;
+    cursor: pointer;
+}
+.btm-text{
+    width: 90%;
+    margin: auto;
+    margin-top:80px ;
+}
+.btm-text-1,
+.btm-text-2,
+.btm-text-3,
+.btm-text-4{
+    text-align: center;
+}
+
+.btm-text div span {
+    font-size: 14px;
+    margin: 0 10px;
+    color: #fff;
+}
+.btm-text-4,
+.btm-text-3 span,
+.btm-text-2 span{
+    font-size: 14px;
+}
+.btm-text-4,
+.btm-text-3{
+    color: #fff;
+}
+.c-l-last {
+    position: absolute;
+    top: 35px;
+    margin-left: 40px;
+    width: 400px;
+    display: flex;
+}
+.c-l-last h2 {
+    font-size: 24px;
+    color: #CE6030;
+    font-weight: 400;
+    margin-right: 100px;
+}
+.c-l-last span {
+    font-size: 16px !important;
+    margin-top: 8px !important;
+    width: 70px;
+    height: 40px;
+    display: block;
+    text-align: center;
+    margin-left: -70px !important;
+    color: #fff;
+}
+.xcbox{
+    position: absolute;
+    top: 145px;
+    opacity: 0;
+    left: -800px;
+    z-index: -1;
+    transition-duration: 100ms;
+    width: 900px;
+    height: 850px;
+    background-color: #fff;
+}
+.xcbox-top{
+    width: 95%;
+    margin: auto;
+    margin-top: 20px;
+}
+.Act{
+    z-index: 1;
+    width: 145px !important;
+    position: absolute;
+}
+.xcbox-top span{
+    width: 95px;
+    height: 36px;
+    display: inline-block;
+    text-align: center;
+    background-color: #F7F8FC;
+    line-height: 36px;
+    font-size: 12px;
+    margin: 0 2.5px;
+}
+.center-left1{
+    width: 20%;
+    height: 585px;
+    padding: 10px 0;
+    background-color: #61AC7F;
+}
+.center-left1 span{
+    font-size: 12px;
+    display: inline-block;
+    width: 100%;
+    height: 20px;
+    line-height: 20px;
+    text-align: center;
+}
+.center-left2{
+    width: 80%;
+    height: 800 ;
+    overflow: hidden auto;    
+}
+.center-left2 div p{
+    background-color: #F1F9F4;
+    width: 100%;
+    height: 20px;
+    line-height: 20px;
+    padding-left: 15px;
+}
+.center-left2 div li{
+    display: inline;
+    width: 30px;
+    height: 30px;
+    color: #ACB4AB;
+    line-height: 30px;
+    float: right;
+}
+.center-left2 div{
+    width:175px;
+    height: 30px;
+    line-height: 30px;
+}
+.center-left2 div img{
+    width: 30px;
+    height: 30px;
+    background-size: cover;
+}
+.center-left2 div div{
+    display: flex;
+    padding-left: 10px;  
+    width:100%;
+    height: 20px; 
+    margin-bottom: 15px;  
+}
+.center-left2 div span{
+    font-size: 12px;
+    width: 60px;
+    height: 20px;
+    cursor: pointer;
+}
+.center-left2 div span:hover{
+    color: green;
+}
+.center-left2 div div i{
+    width: 30px;
+    height: 15px;
+    background: url(../img/三角形.png);
+    margin-top: 9px;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    display: block;
+    transform: rotateZ(90deg);
+}
+.center-left2 .A{
+    width: 100%;
+    height: 195px;
+}
+.center-left2 .B{
+    width: 100%;
+    height: 405px;
+}
+.center-left2 .C{
+    width: 100%;
+    height: 195px;
+}
+.center-left2 .D{
+    width: 100%;
+    height: 195px;
+}
+.center-left2 .E{
+    width: 100%;
+    height: 85px;
+}
+.center-left2 .E div{
+    width: 100%;
+    height: 60px;
+}
+.center-left2 .E .E-text{
+    width: 80px;
+    height: 60px;
+    display: flex;
+    flex-direction: column;
+}
+.center-left2 .E i{
+    margin-top: 19px;
+}
+.center-left2 .E img,
+.center-left2 .E li{
+    margin-top: 15px;
+}
+.center-left2 .E-text span{
+width: 60px;
+height: 30px;
+display: block;
+}
+.center-left2 .F{
+    width: 100%;
+    height: 195px;
+}
+
+.center-left2 .G{
+    width: 100%;
+    height: 145px;
+}
+
+.center-left2 .H{
+    width: 100% ;
+    height: 160px;
+}
+.center-left2 .I span{
+    width: 190px;
+    height: 40px;
+    display: block;
+    text-align: center;
+    color: #C0C2C0;
+}
+.center-left2 .I span i{
+    width: 30px;
+    height: 22px;
+    background: url(../img/三角形.png);
+    margin: auto;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    display: block;
+    transform: rotateZ(180deg);
+}
+.xcbox-bottom{
+    margin-top: 30px;
+    display: flex;
+}
+.xcb-b-l{
+    width: 220px;
+    display: flex;
+    height: 720px;
+    margin-left: 30px;
+    overflow: hidden auto;
+}
+.xcb-b-r{
+    width: 600px;
+    margin-left: 30px;
+}
+.cx,
+.gz{
+    margin-top: 10px;
+}
+.gz p{
+    font-weight: 700;
+    font-size: 16px;
+    color: #1A1A1A;
+}
+.gz div{
+    width: 185px;
+    height: 80px;
+    margin: auto;
+    margin-top: 27.5px;
+    display: flex;
+    flex-direction: column;
+}
+.gz div span{
+    width: 185px;
+    height: 20px;
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #979AA8;
+}
+.gz div button{
+    width: 96px;
+    height: 32px;
+    font-size: 14;
+    border: none;   
+    color: #fff;
+    margin-left: 40px;
+    background-color:#55A776;
+}
+.gz div button:hover{
+    cursor: pointer;
+    color: orange;
+}
+.cx div{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row !important;
+}
+.cx div div div{
+    display: flex;
+    width: 120px;
+    flex-direction: column !important;
+}
+.cx div div p{
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+.cx div div span{
+    font-size: 12px;
+    color: #979AA8;
+}
+#sjx{
+    margin-left: 5px;
+    content: url(../img/三角形.png);
+    width: 15px;
+    height: 10px;
+    transform: rotateZ(90deg);
+}
+.c-c-tbc span:hover,
+.xcbox-top span:hover,
+.xcb-b-r p:hover,
+.cx div div span:hover,
+.cx div div p:hover,
+.gz div span:hover,
+.c-c-tb div p:hover{
+    color: green;
+    cursor: pointer;
+}
+.c-c-btop span:hover{
+    color: orange;
+    cursor: pointer;
+}
+.top-right input:focus {
+    outline:none;
+    border: 1px solid #C0500B;
+}
